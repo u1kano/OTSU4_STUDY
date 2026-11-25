@@ -21,15 +21,15 @@
 <h2 class="text-base font-bold text-slate-900 mb-4">出題範囲を選択してください</h2>
 <div class="space-y-3" id="category-options">
 <label class="flex items-start p-3 border rounded-xl cursor-pointer transition border-indigo-600 bg-indigo-50/50">
-<input type="radio" name="category" value="questions1.json" checked onclick="updateCategoryHighlight()" class="mt-1 h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500">
+<input type="radio" name="category" value="questions1_pickup.json" checked onclick="updateCategoryHighlight()" class="mt-1 h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500">
 <span class="ml-3 text-sm text-slate-700 leading-snug">危険物に関する法令</span>
 </label>
 <label class="flex items-start p-3 border rounded-xl cursor-pointer transition border-slate-200 hover:bg-slate-50">
-<input type="radio" name="category" value="questions2.json" onclick="updateCategoryHighlight()" class="mt-1 h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500">
+<input type="radio" name="category" value="questions2_pickup.json" onclick="updateCategoryHighlight()" class="mt-1 h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500">
 <span class="ml-3 text-sm text-slate-700 leading-snug">基礎的な物理学及び基礎的な化学</span>
 </label>
 <label class="flex items-start p-3 border rounded-xl cursor-pointer transition border-slate-200 hover:bg-slate-50">
-<input type="radio" name="category" value="questions3.json" onclick="updateCategoryHighlight()" class="mt-1 h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500">
+<input type="radio" name="category" value="questions3_pickup.json" onclick="updateCategoryHighlight()" class="mt-1 h-4 w-4 text-indigo-600 border-slate-300 focus:ring-indigo-500">
 <span class="ml-3 text-sm text-slate-700 leading-snug">危険物の性質・火災予防及び消火方法</span>
 </label>
 </div>
@@ -141,7 +141,7 @@
 const RANDOM_QUESTIONS = true;
 
 // const DEFAULT_QUESTION_FILE = 'questions.json';
-const DEFAULT_QUESTION_FILE = 'questions1.json';
+const DEFAULT_QUESTION_FILE = 'questions1_pickup.json';
 
 const DEFAULT_QUESTION_COUNT = 10;
 const RANGE_SIZE = 100;                     // 出題箇所の刻み幅
